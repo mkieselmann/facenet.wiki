@@ -15,3 +15,9 @@ python src/align/align_dataset_mtcnn.py ~/datasets/casia/CASIA-maxpy-clean/ ~/da
 ```bash
 python src/predictor.py --model_dir models/20170216-091149 --data_dir datasets/casia_test --samples_dir datasets/casia_mtcnnpy_182
 ```
+
+### Classify with frozen model
+
+```bash
+python src/predictor.py --model_dir models/20170216-091149 --data_dir datasets/casia_test --samples_dir datasets/casia_mtcnnpy_182 --frozen_model_path /path/to/frozen.pb
+```
