@@ -7,5 +7,5 @@ bazel-bin/tensorflow/python/tools/freeze_graph --input_graph=/path/to/knn_classi
 ## 2. Optimize frozen model
 
 ```
-bazel-bin/tensorflow/python/tools/optimize_for_inference --input=/path/to/frozen.pb --output=/path/to/final.pb --output_names=embeddings,predictions --frozen_graph=True --input_names=input,knn_embeddings,knn_train_embeddings,knn_num_labels,knn_train_labels
+bazel-bin/tensorflow/python/tools/optimize_for_inference --input=/path/to/frozen.pb --output=/path/to/final.pb --output_names=embeddings,predictions --frozen_graph=True --input_names=input,phase_train,knn_embeddings,knn_train_embeddings,knn_num_labels,knn_train_labels
 ```
